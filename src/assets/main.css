@@ -1,0 +1,15 @@
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff; 
+}
+
+.page-container {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
